@@ -40,7 +40,6 @@ Returns json data about all products.
   ```javascript
   $.ajax({
     url: "/products",
-    dataType: "json",
     type: "GET",
     success: function (r) {
       console.log(r);
@@ -94,7 +93,6 @@ Returns json data about a single product.
   ```javascript
   $.ajax({
     url: "/products/60a96d74d2916822287f86c7",
-    dataType: "json",
     type: "GET",
     success: function (r) {
       console.log(r);
@@ -264,7 +262,6 @@ Delete json data about a single product.
   ```javascript
   $.ajax({
     url: "/products/60a96d74d2916822287f86c7",
-    dataType: "json",
     type: "DELETE",
     success: function (r) {
       console.log(r);

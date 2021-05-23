@@ -1,6 +1,6 @@
 ## **Get All Users**
 
-Returns json data about a single user.
+Returns json data about all users.
 
 - **URL**
 
@@ -23,12 +23,12 @@ Returns json data about a single user.
 - **Success Response:**
 
   - **Code:** 200 <br />
-    **Content:** `{ id : 12, name : "Michael Bloom" }`
+    **Content:** `[{ _id : 60a96d74d2916822287f86c7, name : "Michael Bloom" },{ id : 89a96d74d2916822287f86c9, name : "Michael Bloom" }]`
 
 - **Error Response:**
 
-  - **Code:** 404 NOT FOUND <br />
-    **Content:** `{ error : "User doesn't exist" }`
+  - **Code:** 500 INTERNAL SERVER ERROR <br />
+    **Content:** 
 
   OR
 
@@ -39,8 +39,7 @@ Returns json data about a single user.
 
   ```javascript
   $.ajax({
-    url: "/users/1",
-    dataType: "json",
+    url: "/users",
     type: "GET",
     success: function (r) {
       console.log(r);
@@ -68,7 +67,7 @@ Returns json data about a single user.
 
   **Required:**
 
-  `id=[integer]`
+  `_id=[string]`
 
 - **Data Params**
 
@@ -77,7 +76,7 @@ Returns json data about a single user.
 - **Success Response:**
 
   - **Code:** 200 <br />
-    **Content:** `{ id : 12, name : "Michael Bloom" }`
+    **Content:** `{ _id : 60a96d74d2916822287f86c7, name : "Michael Bloom" }`
 
 - **Error Response:**
 
@@ -93,8 +92,7 @@ Returns json data about a single user.
 
   ```javascript
   $.ajax({
-    url: "/users/1",
-    dataType: "json",
+    url: "/users/60a96d74d2916822287f86c7",
     type: "GET",
     success: function (r) {
       console.log(r);
@@ -108,11 +106,11 @@ Returns json data about a single user.
 
 ---
 
-Returns json data about a single user.
+Add json data about a single user.
 
 - **URL**
 
-  localhost:3000/users/:id
+  localhost:3000/users
 
 - **Method:**
 
@@ -134,11 +132,11 @@ Returns json data about a single user.
 - **Success Response:**
 
   - **Code:** 200 <br />
-    **Content:** `{ id : 12, name : "Michael Bloom" }`
+    **Content:** `{ _id : 60a96d74d2916822287f86c7, name : "Michael Bloom" }`
 
 - **Error Response:**
 
-  - **Code:** 404 NOT FOUND <br />
+  - **Code:** 500 INTERNAL SERVER ERROR <br />
     **Content:** `{ error : "User doesn't exist" }`
 
   OR
@@ -150,9 +148,9 @@ Returns json data about a single user.
 
   ```javascript
   $.ajax({
-    url: "/users/1",
+    url: "/users",
     dataType: "json",
-    type: "GET",
+    type: "POST",
     success: function (r) {
       console.log(r);
     },
@@ -165,7 +163,7 @@ Returns json data about a single user.
 
 ---
 
-Returns json data about a single user.
+Update json data about a single user.
 
 - **URL**
 
@@ -173,7 +171,7 @@ Returns json data about a single user.
 
 - **Method:**
 
-  `GET`
+  `PUT`
 
 - **URL Params**
 
@@ -191,7 +189,7 @@ Returns json data about a single user.
 - **Success Response:**
 
   - **Code:** 200 <br />
-    **Content:** `{ id : 12, name : "Michael Bloom" }`
+    **Content:**  `{ _id : 60a96d74d2916822287f86c7, name : "Michael Bloom" }`
 
 - **Error Response:**
 
@@ -207,9 +205,9 @@ Returns json data about a single user.
 
   ```javascript
   $.ajax({
-    url: "/users/1",
+    url: "/users/60a96d74d2916822287f86c7",
     dataType: "json",
-    type: "GET",
+    type: "PUT",
     success: function (r) {
       console.log(r);
     },
@@ -222,7 +220,7 @@ Returns json data about a single user.
 
 ---
 
-Returns json data about a single user.
+Delete json data about a single user.
 
 - **URL**
 
@@ -230,13 +228,13 @@ Returns json data about a single user.
 
 - **Method:**
 
-  `GET`
+  `DELETE`
 
 - **URL Params**
 
   **Required:**
 
-  `id=[integer]`
+  `_id=[string]`
 
 - **Data Params**
 
@@ -245,7 +243,7 @@ Returns json data about a single user.
 - **Success Response:**
 
   - **Code:** 200 <br />
-    **Content:** `{ id : 12, name : "Michael Bloom" }`
+    **Content:** `{ _id : 60a96d74d2916822287f86c7, name : "Michael Bloom" }`
 
 - **Error Response:**
 
@@ -261,9 +259,8 @@ Returns json data about a single user.
 
   ```javascript
   $.ajax({
-    url: "/users/1",
-    dataType: "json",
-    type: "GET",
+    url: "/users/60a96d74d2916822287f86c7",
+    type: "DELETE",
     success: function (r) {
       console.log(r);
     },
