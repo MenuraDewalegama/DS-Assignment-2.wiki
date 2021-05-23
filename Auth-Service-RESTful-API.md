@@ -47,11 +47,11 @@ Returns a JSON Web Token.
 - **Sample Call:**
 
   ```javascript
-  // TODO: change the example
+
   $.ajax({
-    url: "/users/1",
+    url: "auth",
     dataType: "json",
-    type: "GET",
+    type: "POST",
     success: function (r) {
       console.log(r);
     },
