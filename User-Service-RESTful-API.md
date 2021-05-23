@@ -4,7 +4,7 @@ Returns json data about a single user.
 
 - **URL**
 
-  /users/:id
+  localhost:3000/users
 
 - **Method:**
 
@@ -14,7 +14,7 @@ Returns json data about a single user.
 
   **Required:**
 
-  `id=[integer]`
+  None
 
 - **Data Params**
 
@@ -58,7 +58,7 @@ Returns json data about a single user.
 
 - **URL**
 
-  /users/:id
+  localhost:3000/users/:id
 
 - **Method:**
 
@@ -112,21 +112,24 @@ Returns json data about a single user.
 
 - **URL**
 
-  /users/:id
+  localhost:3000/users/:id
 
 - **Method:**
 
-  `GET`
+  `POST`
 
 - **URL Params**
 
   **Required:**
 
-  `id=[integer]`
+  None
 
 - **Data Params**
 
-  None
+  `name=[string]`
+  `password=[string]`
+  `contactNo=[string]`
+  `type=[string]`
 
 - **Success Response:**
 
@@ -166,7 +169,7 @@ Returns json data about a single user.
 
 - **URL**
 
-  /users/:id
+  localhost:3000/users/:id
 
 - **Method:**
 
@@ -176,11 +179,14 @@ Returns json data about a single user.
 
   **Required:**
 
-  `id=[integer]`
+  None
 
 - **Data Params**
 
-  None
+  `name=[string]`
+  `password=[string]`
+  `contactNo=[string]`
+  `type=[string]`
 
 - **Success Response:**
 
@@ -220,7 +226,7 @@ Returns json data about a single user.
 
 - **URL**
 
-  /users/:id
+  localhost:3000/users/:id
 
 - **Method:**
 
